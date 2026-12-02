@@ -1,0 +1,6 @@
+﻿Thành phần,Nội dung,Căn cứ
+Mục tiêu nghiệp vụ,"Cung cấp dữ liệu và công cụ để SCO lập song song báo cáo ngân sách và pháp định (BLBAR), báo cáo tài chính toàn diện thường niên (CAFR) và đối chiếu kết quả giữa hai hệ thống.","SPR 9 [1, mục 3.1–3.2]"
+Phạm vi bàn giao,"Các quy trình P1/P2 về kiến trúc sổ cái, giao diện, xử lý dữ liệu, công cụ phân tích, báo cáo và chuyển đổi dữ liệu. Các chức năng P3 nằm ngoài phạm vi nghiên cứu.","SPR 9 [1, mục 3.4.2 và Phụ lục C]"
+Đơn vị chịu trách nhiệm,Văn phòng dự án FI$Cal điều phối triển khai và hỗ trợ sau phát hành. SCO thực hiện công việc kiểm thử nghiệp vụ và xác minh dữ liệu tài chính.,"Kiểm toán [2, Governing Entities và phần xác minh]"
+Mốc chính,"Theo SPR 9, phát hành trong tháng 12/2020, 03/2021 và 06/2021. Kế hoạch dành 12 tháng tiếp theo cho hỗ trợ và xác minh.","SPR 9 [1, mục 3.4.2.2] và kiểm toán [2]"
+Tiêu chí kiểm soát đề xuất,"Khi phát hành, đối chiếu phạm vi đã chốt với hồ sơ UAT và ngoại lệ. Khi xác minh, lưu kết quả đối chiếu số dư, người xử lý và kết luận cho từng sai khác trọng yếu.",Tiêu chí của nghiên cứu

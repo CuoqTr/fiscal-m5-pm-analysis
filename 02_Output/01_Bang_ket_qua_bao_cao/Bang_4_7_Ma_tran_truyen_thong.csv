@@ -1,0 +1,6 @@
+﻿Thông tin,Người gửi → nhận,"Kỳ, kênh và điều kiện",Quyết định cần ghi lại
+UAT của P1,"Điều phối UAT SCO → quản lý phát hành, PMO",Rà trong sprint chuẩn bị của từng BP. Kiểm tra kết quả khi đến kỳ người dùng chạy thử.,"Xác nhận dữ liệu thử, người thực hiện và ngày chạy dự kiến cho từng quy trình."
+Sẵn sàng phát hành P2,Quản lý phát hành → SCO và PMO,Họp trước phát hành khi còn quy trình P2 chưa thực hiện UAT.,"Chốt phần cần kiểm thử lại, đầu mối xử lý và quyết định cho đợt phát hành."
+Xác minh và nhân sự,Đầu mối xác minh SCO → PMO,"Hằng tuần, qua lịch và bảng nguồn lực; khối lượng vượt khả năng hoặc chưa có lịch cập nhật.","Ưu tiên bộ báo cáo, giao người hỗ trợ và xác định ngày trình lịch mới."
+Sai khác số dư,"Đầu mối đối chiếu SCO → nhóm xác minh, tích hợp","Theo kỳ chốt sổ, qua sổ ngoại lệ; còn sai khác trọng yếu chưa có người xử lý.","Giao người chịu trách nhiệm, thời hạn giải trình và ngày đối chiếu lại."
+Ngân sách,Đầu mối tài chính → PMO và đơn vị quản lý ngân sách,"Khi chốt kỳ, qua bảng đối chiếu; thực chi hoặc dự báo vượt mức duyệt cùng phạm vi.","Giải trình khoản chênh, xác định phạm vi ảnh hưởng và cập nhật dự báo."

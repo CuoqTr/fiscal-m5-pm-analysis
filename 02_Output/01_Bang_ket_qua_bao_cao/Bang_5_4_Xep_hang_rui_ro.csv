@@ -1,0 +1,7 @@
+﻿Mã,Rủi ro,"ID, mức gốc",Kỳ bằng chứng,X,T,Điểm
+R-01,Thiếu năng lực xác minh dữ liệu,Chưa có,11/2021 · kiểm toán [2],4,5,20
+R-02,Sai khác số dư sổ cái khi đối chiếu,557 · Medium,09/2020 · SPR 9 [1],4,4,16
+R-03,Chậm triển khai một số chức năng P2,563 · Low,09/2020 · SPR 9 [1],3,5,15
+R-04,Mất đồng bộ hai hệ thống,520 · Low,09/2020 · SPR 9 [1],3,4,12
+R-05,Tồn đọng lỗi qua nhiều đợt phát hành,550 · Low,09/2020 · SPR 9 [1],3,3,9
+R-06,Gián đoạn phối hợp khi làm việc từ xa,579 · Low,09/2020 · SPR 9 [1],2,3,6

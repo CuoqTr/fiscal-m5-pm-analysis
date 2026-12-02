@@ -1,0 +1,16 @@
+﻿STT,BP,Mô_tả,Ưu_tiên,Build_Validation_pct,UAT_Execution_pct,Đơn_vị,Ghi_chú,Nguồn,Trang,Trang_PDF,Mục,Nguồn/Trang
+1,BP77A,FI- Ledger Architecture – BLBAR,P1,100,56,SCO,,FICal_Special_Project_Report_9.pdf,38,48,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 38; PDF 48
+2,BP77B,FI- Ledger Architecture – GAAP,P1,100,33,SCO,,FICal_Special_Project_Report_9.pdf,38,48,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 38; PDF 48
+3,BP67A,FI- GAAP: Ledger Analysis Tool,P1,100,38,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+4,BP63A,FI- BLBAR Ledger Analysis Tool,P1,100,40,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+5,BP65A,FI- GAAP Data Processing,P1,100,0,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+6,BP61,FI- BLBAR Data Processing,P1,100,0,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+7,BP79,"Legacy Accounting Transactions - INFGL108 TC Codes 34, 71, 84 (Non-FI$Cal Department Year-End Accrual Transactions)",P1,100,100,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+8,BP65B,FI- GAAP Govt Wide Data Processing,P2,100,0,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+9,BP67B,FI - GAAP: Ledger Analysis Tool,P2,100,0,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+10,BP63B,FI - BLBAR Ledger Analysis Tool,P2,100,40,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+11,BP66,FI - GAAP Reports (Group A),P2,100,0,SCO,Bảng 5 ghi BP66; Phụ lục C ghi BP66A. Giữ nguyên mã nguồn.,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+12,BP62A,FI - BLBAR Reports (Group A),P2,100,10,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+13,BP80,FI - BLBAR Reports - Supplement,P2,100,0,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+14,BP85A,FI – BLBAR Beginning Balance Ledger Conversion - Mock Conversion #1 for UAT,P2,100,0,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49
+15,BP85B,FI- GAAP Beginning Balance Ledger Conversion - Mock Conversion #2 for UAT,P2,100,0,SCO,,FICal_Special_Project_Report_9.pdf,39,49,Table 5,FICal_Special_Project_Report_9.pdf; Table 5; trang 39; PDF 49

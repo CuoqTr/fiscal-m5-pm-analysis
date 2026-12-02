@@ -1,0 +1,4 @@
+﻿Feature ID và nguồn,Căn cứ gán gói,Kết quả truy vết
+29264 · BP79,"Chức năng cập nhật giao diện INFGL108 cho các mã giao dịch TC34, TC71 và TC84.",Gói 1.1.3 – giao diện giao dịch kế toán. Mô tả đợt 1 có giao diện nhận dữ liệu từ hệ thống cũ của SCO.
+30593 · BP66A,"Chức năng trích xuất dữ liệu cho báo cáo bảng cân đối GAAP theo quỹ. Phụ lục C ghi BP66A, còn Bảng 5 ghi BP66.",Gói 1.4.3 – báo cáo GAAP nhóm A. Lưu cả hai mã khi đối chiếu với UAT. Đợt của gói còn thiếu căn cứ trong bảng truy vết.
+46721 · M5 COA Updates,Nguồn mô tả việc tạo hoặc cập nhật các trường của hệ thống tài khoản. Bảng trích không có mã BP cho dòng này.,Gói 1.5.3 – cập nhật hệ thống tài khoản. Tên nhóm và mô tả chức năng là căn cứ gán gói.

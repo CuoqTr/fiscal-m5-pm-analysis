@@ -1,0 +1,6 @@
+﻿Mã và loại,"Nội dung, phạm vi",Mức nguồn / điểm đề xuất,Hành động và đầu mối đề xuất
+R-01 • Rủi ro suy ra,Thiếu năng lực xác minh phần việc còn lại sau phát hành.,Chưa có mã nguồn / 20,"SCO lập lịch theo năng lực thực có, ưu tiên bộ báo cáo trọng yếu và bố trí người dự phòng."
+R-02 • Rủi ro #557,Sai khác khi đối chiếu số dư; phạm vi dùng chung M4/M5.,Medium / 16,"SCO mở sổ ngoại lệ, gán người xử lý và chốt lần đối chiếu lại."
+R-03 • Rủi ro #563,Khả năng một số chức năng P2 lỡ lịch phát hành.,Low / 15,Đầu mối phát hành rà soát lịch UAT và thời gian kiểm thử lại trước khi bàn giao.
+I-01 • Vấn đề #553,Khả năng hoàn tất UAT đúng lịch đã được dự án ghi thành vấn đề.,Medium / —,SCO rà điều kiện kiểm thử theo lịch từng BP. Đối chiếu riêng bằng chứng về vấn đề #553.
+I-02 • Vấn đề theo kiểm toán,Công việc xác minh dữ liệu sau phát hành đã chậm.,Chậm theo kiểm toán / —,SCO và văn phòng dự án cập nhật phần việc còn lại và ngày xem xét lịch mới.

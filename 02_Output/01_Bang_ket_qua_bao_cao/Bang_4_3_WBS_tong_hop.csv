@@ -1,0 +1,8 @@
+﻿Nhóm đầu ra,Số gói,Số chức năng,Đầu ra hoặc đợt đối chiếu cấp gói
+1.1 Sổ cái và tích hợp,3,12,"Nhóm kiến trúc sổ cái BLBAR, GAAP và giao diện BP79; đối chiếu với đợt 1."
+1.2 Xử lý dữ liệu,3,25,BP65A và BP61 liên hệ đợt 2; xử lý GAAP cấp toàn bang BP65B liên hệ đợt 3.
+1.3 Công cụ phân tích,4,24,"Công cụ phân tích sổ cái BLBAR và GAAP cho P1, P2."
+1.4 Báo cáo tài chính,3,20,"Báo cáo BLBAR nhóm A, báo cáo bổ sung và báo cáo GAAP nhóm A."
+1.5 Chuyển đổi và nền tảng,4,10,"Chuyển đổi thử số dư, cập nhật hệ thống tài khoản và nâng cấp Oracle."
+1.6 Công việc dùng chung,4,—,"1.6.1 UAT; 1.6.2 hồ sơ ba đợt phát hành; 1.6.3 hỗ trợ, chuyển giao; 1.6.4 xác minh dữ liệu."
+Tổng,21,91,Mỗi mã chức năng được tính một lần trong danh mục.

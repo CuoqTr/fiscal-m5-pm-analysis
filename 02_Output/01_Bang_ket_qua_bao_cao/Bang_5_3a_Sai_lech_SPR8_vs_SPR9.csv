@@ -1,0 +1,5 @@
+﻿Mốc đối chiếu,SPR 8,SPR 9,Δ tháng,Căn cứ ghép mốc
+Triển khai đủ P1/P2,07/2020,06/2021,+11,Hạn chung so với tháng phát hành đợt cuối.
+Kết thúc kỳ UAT của BP61,03/2020,02/2021,+11,"Xử lý dữ liệu sổ BLBAR. Ô cuối còn UAT là T/RT, sprint 121."
+Kết thúc kỳ UAT của BP80,03/2020,06/2021,+15,"Báo cáo bổ sung BLBAR. Ô T cuối ở sprint 125, kết thúc ngày 01/06."
+Bắt đầu hỗ trợ bản đã phát hành,07/2020,12/2020,+5,"SPR 8 bắt đầu hỗ trợ sau triển khai chung. SPR 9 huy động đội hỗ trợ ngay từ đợt 1, sprint 120."
